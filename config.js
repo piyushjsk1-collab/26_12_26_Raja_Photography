@@ -9,7 +9,7 @@ const SITE_CONFIG = {
     whatsappNumber: "917995618317",
 
     // 2. Single WhatsApp Message (Har button click par yahi msg jayega)
-    whatsappMessage: "Hello Raja Photography! Mujhe photoshoot booking ke baare me enquiry karni hai.",
+    whatsappMessage: "Hello! I want !D.",
 
     // 3. Display details (optional)
     phoneNumberDisplay: "09824543891",
